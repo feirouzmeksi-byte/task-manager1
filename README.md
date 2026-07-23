@@ -1,16 +1,25 @@
-# React + Vite
+# 📌 React Task Manager Pro
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, feature-rich Task Management web application built with **React** and **Vite**. Designed to help users stay organized, prioritize tasks, and track their daily productivity with an intuitive UI.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+- 📝 **Full CRUD Operations:** Add, complete, edit, and delete tasks easily.
+- 🎯 **Priority Management:** Set task priority (`High` 🔴, `Medium` 🟡, `Low` 🟢).
+- 🏷️ **Categorization:** Tag tasks by categories (`Personal` 🏠, `Work` 💼, `Study` 📚, `Shopping` 🛒).
+- 📅 **Custom Due Date Selector:** Pick dates using dedicated Day, Month, and Year selectors with **Overdue Warnings** ⚠️.
+- 🔍 **Real-Time Search & Filtering:** Filter tasks by status (`All`, `Active`, `Completed`) and search keywords dynamically.
+- 📊 **Progress Tracker:** Dynamic progress bar showing completion percentage and real-time statistics.
+- 🌙 **Dark / Light Theme:** Toggle between dark and light modes with persistent user preference.
+- 💾 **Local Persistence & Export:** Automatically saves tasks to `LocalStorage` and supports downloading a `.json` backup.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Frontend:** React (Hooks: `useState`, `useEffect`)
+- **Build Tool:** Vite
+- **Styling:** Dynamic Inline CSS
+- **State Persistence:** Browser `LocalStorage`
